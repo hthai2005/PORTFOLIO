@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Lương Nguyễn Hoàng Thái — Frontend Developer Intern Portfolio"
+    />
+    <link rel="icon" type="image/png" href="assets/profile.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Lương Nguyễn Hoàng Thái | Portfolio & CV</title>
+  </head>
+  <body>
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="home">
+        <div class="container hero__layout">
+          <div class="hero__content">
+            <span class="badge">🎓 Sinh viên Năm 3 · CNTT</span>
+            <h1 class="hero__name">Lương Nguyễn Hoàng Thái</h1>
+            <h2 class="hero__title">
+              <span class="hero__title-label">Ứng tuyển:</span>
+              <span class="hero__title-role">Thực tập sinh Frontend Developer</span>
+            </h2>
+            <div class="hero__divider" aria-hidden="true"></div>
+            <p class="hero__intro" id="about">
+              Sinh viên năm 3 ngành Công nghệ Thông tin tại Đại học Bình Dương,
+              có kiến thức về HTML, CSS, JavaScript, ReactJS. Yêu thích phát
+              triển giao diện web và luôn chủ động học hỏi công nghệ mới. Mong
+              muốn ứng tuyển vị trí Frontend Intern để tích lũy kinh nghiệm thực
+              tế và nâng cao kỹ năng phát triển sản phẩm.
+            </p>
+          </div>
+
+          <aside class="hero__aside reveal">
+            <div class="profile-block__photo-wrap">
+              <img
+                src="assets/profile.png"
+                alt="Lương Nguyễn Hoàng Thái"
+                class="profile-block__photo"
+                width="200"
+                height="200"
+              />
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Main content -->
+      <div class="container content-grid">
+        <aside class="sidebar">
+          <section class="panel panel--info reveal" id="contact">
+            <h2 class="panel__title panel__title--bar">Thông tin cá nhân</h2>
+            <ul class="info-rows">
+              <li class="info-row">
+                <span class="info-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                    <circle cx="12" cy="7" r="4" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-row__label">Họ tên</span>
+                  <span class="info-row__value info-row__value--name"
+                    >Lương Nguyễn Hoàng Thái</span
+                  >
+                </div>
+              </li>
+              <li class="info-row">
+                <span class="info-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-row__label">Địa chỉ</span>
+                  <span class="info-row__value"
+                    >Phường Bến Cát, TP. Hồ Chí Minh</span
+                  >
+                </div>
+              </li>
+              <li class="info-row">
+                <span class="info-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"
+                    />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-row__label">Gmail</span>
+                  <a
+                    class="info-row__value info-row__value--link"
+                    href="mailto:lt030605@gmail.com"
+                    >lt030605@gmail.com</a
+                  >
+                </div>
+              </li>
+              <li class="info-row">
+                <span class="info-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-row__label">SĐT</span>
+                  <a
+                    class="info-row__value info-row__value--link"
+                    href="tel:+84886593168"
+                    >(+84) 886 593 168</a
+                  >
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Education -->
+          <section class="panel reveal" id="education">
+            <h2 class="panel__title panel__title--bar">Học vấn</h2>
+            <article class="timeline-item">
+              <p class="timeline-item__time">Tháng 7.2023 – nay</p>
+              <h3 class="timeline-item__title">Đại học Bình Dương</h3>
+              <p class="timeline-item__sub">
+                Chuyên ngành: <strong>Thiết kế đồ họa</strong>
+              </p>
+            </article>
+          </section>
+
+          <!-- Skills -->
+          <section class="panel reveal" id="skills">
+            <h2 class="panel__title panel__title--bar">Kỹ năng chuyên môn</h2>
+
+            <div class="skill-block">
+              <h3 class="skill-block__label">Ngôn ngữ & Framework</h3>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+                <span>ReactJS</span>
+                <span>Tailwind CSS</span>
+              </div>
+            </div>
+
+            <div class="skill-block">
+              <h3 class="skill-block__label">Kiến thức & Hệ thống</h3>
+              <ul class="check-list">
+                <li>Hiểu biết về Web & Trình duyệt</li>
+                <li>Giao tiếp API</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Soft skills -->
+          <section class="panel reveal">
+            <h2 class="panel__title panel__title--bar">Kỹ năng mềm & Ngoại ngữ</h2>
+
+            <div class="skill-block">
+              <h3 class="skill-block__label">Ngoại ngữ</h3>
+              <p class="skill-block__text">
+                Tiếng Anh — Giao tiếp & đọc tài liệu kỹ thuật
+              </p>
+            </div>
+
+            <div class="skill-block">
+              <h3 class="skill-block__label">Kỹ năng mềm</h3>
+              <ul class="check-list check-list--green">
+                <li>Hòa đồng, làm việc nhóm hiệu quả</li>
+                <li>Thích nghi nhanh với công nghệ mới</li>
+                <li>Chủ động học hỏi công nghệ mới</li>
+              </ul>
+            </div>
+          </section>
+        </aside>
+
+        <!-- Projects -->
+        <section class="projects" id="projects">
+          <div class="panel reveal">
+            <h2 class="panel__title panel__title--bar">Dự án tiêu biểu</h2>
+
+            <article class="project-card">
+              <div class="project-card__preview project-card__preview--flashcard">
+                <span class="project-card__emoji">📚</span>
+                <span class="project-card__preview-label">FlashCard Study</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span class="role-badge">Frontend Developer</span>
+                  <span class="tech-badge">React · Vite · Tailwind CSS</span>
+                </div>
+                <h3 class="project-card__title">Web Học Từ Vựng</h3>
+                <p class="project-card__desc">
+                  Ứng dụng học từ vựng với thuật toán Spaced Repetition (SM-2).
+                  Quản lý thẻ, theo dõi tiến độ học tập và tích hợp AI tạo câu
+                  hỏi.
+                </p>
+                <ul class="check-list check-list--green">
+                  <li>Quản lý từ vựng & phương pháp SM-2</li>
+                  <li>Biểu đồ tiến độ trực quan</li>
+                  <li>Xác thực JWT & tích hợp API</li>
+                </ul>
+                <a
+                  href="https://github.com/hthai2005/FlashCard-Study"
+                  class="btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Xem GitHub
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__preview project-card__preview--movie">
+                <span class="project-card__emoji">🎬</span>
+                <span class="project-card__preview-label">MovieVler</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span class="role-badge">Frontend Developer</span>
+                  <span class="tech-badge">React · REST API · Responsive</span>
+                </div>
+                <h3 class="project-card__title">Web Xem Phim</h3>
+                <p class="project-card__desc">
+                  Nền tảng khám phá phim với giao diện responsive. Xem phim
+                  trending, tìm kiếm, chi tiết phim và quản lý danh sách yêu
+                  thích.
+                </p>
+                <ul class="check-list check-list--green">
+                  <li>Phim trending & tìm kiếm</li>
+                  <li>Trang chi tiết phim</li>
+                  <li>Danh sách yêu thích</li>
+                </ul>
+                <a
+                  href="https://github.com/hthai2005/movievler"
+                  class="btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Xem GitHub
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>
+          &copy;Lương Nguyễn Hoàng Thái · Portfolio & CV · Được xây dựng
+          với HTML + CSS + JavaScript
+        </p>
+      </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Cuộn lên đầu trang">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
